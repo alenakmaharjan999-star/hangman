@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Hangman</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+    
+    <div class="game-container glass-panel">
+        <header>
+            <h1>HANGMAN</h1>
+            <p class="subtitle">Guess the hidden word</p>
+        </header>
+
+        <div class="game-content">
+            <div class="hangman-drawing">
+                <svg viewBox="0 0 200 250" class="figure-container">
+                    <!-- Gallows -->
+                    <line x1="20" y1="230" x2="100" y2="230" class="draw-part gallows" />
+                    <line x1="60" y1="230" x2="60" y2="20" class="draw-part gallows" />
+                    <line x1="60" y1="20" x2="140" y2="20" class="draw-part gallows" />
+                    <line x1="140" y1="20" x2="140" y2="50" class="draw-part gallows" />
+                    
+                    <!-- Head -->
+                    <circle cx="140" cy="70" r="20" class="draw-part figure-part" id="part-0" />
+                    <!-- Body -->
+                    <line x1="140" y1="90" x2="140" y2="150" class="draw-part figure-part" id="part-1" />
+                    <!-- Left Arm -->
+                    <line x1="140" y1="100" x2="120" y2="130" class="draw-part figure-part" id="part-2" />
+                    <!-- Right Arm -->
+                    <line x1="140" y1="100" x2="160" y2="130" class="draw-part figure-part" id="part-3" />
+                    <!-- Left Leg -->
+                    <line x1="140" y1="150" x2="120" y2="190" class="draw-part figure-part" id="part-4" />
+                    <!-- Right Leg -->
+                    <line x1="140" y1="150" x2="160" y2="190" class="draw-part figure-part" id="part-5" />
+                </svg>
+            </div>
+
+            <div class="game-status">
+                <div class="word-display" id="word-display">
+                    <!-- Word letters go here -->
+                </div>
+                
+                <div class="message" id="message"></div>
+
+                <div class="keyboard" id="keyboard">
+                    <!-- Keyboard keys go here -->
+                </div>
+            </div>
+        </div>
+
+        <button id="restart-btn" class="glass-btn hidden">Play Again</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
